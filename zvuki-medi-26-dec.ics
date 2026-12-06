@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zvuki Medi//Sound Healing//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zvuki-medi-20261226-1330@mestobe.ru
+DTSTAMP:20261206T204900Z
+DTSTART:20261226T103000Z
+DTEND:20261226T120000Z
+SUMMARY:Звуки меди — Звуковая терапия
+LOCATION:Balance Hall «Место Быть»\, ул. Мясницкая\, 24/7\, стр. 1\, Москва
+DESCRIPTION:Живой сет звуковой терапии (медные поющие чаши). Ведущие: Сергей и Павел. Участие — donation. Количество мест ограничено. м. Чистые пруды / Тургеневская / Сретенский бульвар (4–5 мин пешком). https://mestobe.ru
+GEO:55.762511;37.636448
+URL:https://mestobe.ru
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Через 2 часа — Звуки меди в Balance Hall «Место Быть» (Мясницкая, 24/7с1)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
