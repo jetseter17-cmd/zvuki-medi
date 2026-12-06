@@ -8,20 +8,23 @@ X-WR-CALNAME:Звуки меди — 26 декабря в 13:30
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
 UID:zvuki-medi-20261226-1330@mestobe.ru
-DTSTAMP:20261206T215200Z
+DTSTAMP:20261206T215400Z
 DTSTART:20261226T103000Z
 DTEND:20261226T120000Z
 STATUS:CONFIRMED
-SEQUENCE:0
+SEQUENCE:1
 SUMMARY:Звуки меди — Звуковая терапия
-LOCATION:Balance Hall «Место Быть»\, ул. Мясницкая\, 24/7\, стр. 1\, Москва
-DESCRIPTION:Живой сет звуковой терапии (медные поющие чаши). Ведущие: Сергей и Павел. Участие — donation. Количество мест ограничено. м. Чистые пруды / Тургеневская / Сретенский бульвар (4–5 мин пешком). https://mestobe.ru
-GEO:55.762511;37.636448
-URL:https://mestobe.ru
+LOCATION:Место быть\, Мясницкая ул.\, 24/7с1\, Москва
+DESCRIPTION:Живой сет звуковой терапии (медные поющие чаши). Ведущие: Сергей и Павел. Участие — donation. Количество мест ограничено.
+
+м. Чистые пруды / Тургеневская / Сретенский бульвар (4–5 мин пешком)
+Яндекс Карты: https://yandex.ru/maps/org/mesto_byt/119053995261
+Сайт: https://mestobe.ru
+URL:https://yandex.ru/maps/org/mesto_byt/119053995261
 BEGIN:VALARM
 TRIGGER:-PT2H
 ACTION:DISPLAY
-DESCRIPTION:Через 2 часа — Звуки меди в Balance Hall «Место Быть» (Мясницкая, 24/7с1)
+DESCRIPTION:Через 2 часа — Звуки меди в Balance Hall «Место быть» (Мясницкая ул., 24/7с1)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
